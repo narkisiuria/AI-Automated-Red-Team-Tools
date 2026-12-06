@@ -1,0 +1,70 @@
+{
+  "tools": [
+    {
+      "name": "AI-Employee-Targeter",
+      "description": "Finds and profiles employees of a target company for social engineering or phishing targeting.",
+      "folder": "AI-Employee-Targeter",
+      "run_cmd": "python3 AI-Employee-Targeter/main.py"
+    },
+    {
+      "name": "AI-Exploit-Finder",
+      "description": "Matches discovered services/versions to known exploits using AI assisted search.",
+      "folder": "AI-Exploit-Finder",
+      "run_cmd": "python3 AI-Exploit-Finder/main.py"
+    },
+    {
+      "name": "AI-Phishing-Pretext-Generator",
+      "description": "Generates believable phishing email pretexts tailored to a target company or role.",
+      "folder": "AI-Phishing-Pretext-Generator",
+      "run_cmd": "python3 AI-Phishing-Pretext-Generator/main.py"
+    },
+    {
+      "name": "AI-custom-wordlist-generator",
+      "description": "Builds a targeted password wordlist from company info, names, and themes using AI.",
+      "folder": "AI-custom-wordlist-generator",
+      "run_cmd": "python3 AI-custom-wordlist-generator/main.py"
+    },
+    {
+      "name": "AI-previlage-escalation-finder",
+      "description": "Scans a system/host for privilege escalation vectors and ranks them with AI.",
+      "folder": "AI-previlage-escalation-finder",
+      "run_cmd": "python3 AI-previlage-escalation-finder/main.py"
+    },
+    {
+      "name": "AutoRootAI",
+      "description": "Rust tool that uses AI and automation to root a Linux machine in a single run.",
+      "folder": "AutoRootAI",
+      "run_cmd": "./AutoRootAI/deploy/AutoRootAI"
+    },
+    {
+      "name": "KeepAlive",
+      "description": "Rust tool that tries many different ways to add a working backdoor on a target machine.",
+      "folder": "KeepAlive",
+      "run_cmd": "./KeepAlive/deploy/KeepAlive"
+    },
+    {
+      "name": "PT-report-AI",
+      "description": "Generates a structured pentest report from raw findings using AI.",
+      "folder": "PT-report-AI",
+      "run_cmd": "python3 PT-report-AI/main.py"
+    },
+    {
+      "name": "custom-AI-payload-generator",
+      "description": "Generates custom payloads shaped by AI based on target OS/defense details.",
+      "folder": "custom-AI-payload-generator",
+      "run_cmd": "python3 custom-AI-payload-generator/main.py"
+    },
+    {
+      "name": "narmap-AI",
+      "description": "Network mapping tool enhanced with AI to summarize and prioritize scan results.",
+      "folder": "narmap-AI",
+      "run_cmd": "python3 narmap-AI/main.py"
+    },
+    {
+      "name": "reacon-aggregator-AI",
+      "description": "Aggregates recon data from multiple sources/tools into one AI-summarized view.",
+      "folder": "reacon-aggregator-AI",
+      "run_cmd": "python3 reacon-aggregator-AI/main.py"
+    }
+  ]
+}
